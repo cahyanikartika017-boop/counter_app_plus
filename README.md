@@ -14,3 +14,6 @@ Aplikasi Flutter sederhana untuk menghitung dengan fitur tambahan seperti riwaya
 1. Clone repository ini:
    ```bash
    git clone https://github.com/cahyanikartika017-boop/counter_app_plus.git
+
+## Screenshot Halaman Utama
+![Screenshot Aplikasi](assets/screenshots/main_screen.png)
